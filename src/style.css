@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+  font-family: 'Murs Gothic';
+  src: url('src/assets/fonts/mursgothic-widedark.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-murs-gothic {
+  font-family: 'Murs Gothic', 'Segoe UI', sans-serif;
+}
+
+:root {
+  --font-segoe: 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+  font-family: var(--font-segoe);
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+#app {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  width: 100vh;
+  height: 100vh;
+}
+
+
